@@ -4,11 +4,11 @@ product: experience cloud
 user-guide-title: Adobe Experience Cloud – Versionshinweise
 breadcrumb-title: Zentrale Versionshinweise
 user-guide-description: Erfahren Sie mehr über neue Funktionen, Fehlerbehebungen und wichtige Hinweise in Adobe Experience Cloud und Experience Platform.
-user-guide-url: https://www.adobe.com/de
+user-guide-url: https://www.adobe.com
 color: red
-source-git-commit: 06b54e22fdb841bcb4c6ecaf50336786e43839fd
+source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
 workflow-type: tm+mt
-source-wordcount: '130'
+source-wordcount: '132'
 ht-degree: 91%
 ---
 
@@ -18,6 +18,7 @@ ht-degree: 91%
 + {hide-from-toc}[Versionshinweise zum Adobe-Systemstatus](system-status-release-notes.md)
 + Frühere Versionshinweise {#previous}
   + 2026 {#2026}
+    + [November 2026](c-legacy-releases/2026/11082026.md)
     + [Oktober 2026](c-legacy-releases/2026/10152026.md)
     + [September 2026](c-legacy-releases/2026/09112026.md)
     + [August 2026](c-legacy-releases/2026/08142026.md)
